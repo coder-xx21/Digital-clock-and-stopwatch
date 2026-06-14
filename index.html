@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital Clock & Stopwatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Digital Clock & Stopwatch</h1>
+      <div class="controls">
+        <label class="switch">
+          <input id="formatToggle" type="checkbox">
+          <span class="slider"></span>
+          <span class="label">24H</span>
+        </label>
+        <label class="switch">
+          <input id="themeToggle" type="checkbox">
+          <span class="slider"></span>
+          <span class="label">Light</span>
+        </label>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card clock-card">
+        <div class="clock-inner">
+          <div class="time-glow" id="time">00:00:00</div>
+          <div class="am-pm" id="ampm">AM</div>
+        </div>
+        <div class="date" id="date">Loading date...</div>
+      </section>
+
+      <section class="card stopwatch-card">
+        <div class="stopwatch-top">
+          <div class="stopwatch-time" id="sw-time">00:00:00.000</div>
+          <div class="sw-controls">
+            <button id="sw-start" class="btn primary">Start</button>
+            <button id="sw-stop" class="btn" disabled>Stop</button>
+            <button id="sw-reset" class="btn" disabled>Reset</button>
+            <button id="sw-lap" class="btn" disabled>Lap</button>
+          </div>
+        </div>
+        <div class="laps" id="laps">
+          <h3>Laps</h3>
+          <ol id="lap-list"></ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">Open this file in your browser to run the site locally.</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

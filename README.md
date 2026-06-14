@@ -1,5 +1,6 @@
 # Digital Clock & Stopwatch
-
+**Intern ID:** CITS4237
+This is a frontend web development project built for my Codtech internship...
 Simple, responsive Digital Clock and Stopwatch built with HTML, CSS, and JavaScript.
 
 ## What this is
